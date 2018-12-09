@@ -10,6 +10,7 @@
 
 * Armazenamento de todos data-types na base de dados
 
+* Visualização do Ranking
 
 ## Detalhes de implementação
 
