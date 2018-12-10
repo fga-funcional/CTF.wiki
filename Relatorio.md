@@ -23,7 +23,7 @@ Não, pois não foi identificado necessidade.
 Sim. As funcionalidades implementadas foram, Visualização de diferentes seções, Listagem de FLAGS de uma seção, Possibilidade de responder FLAGS, Armazenamento de todos data-types na base de dados e Visualização do Ranking.
 
 ### Implementa interações de forma eficiente?
-Parcialmente, pois ao efetuar o POST de cadastro do Player, é necessário reiniciar a aplicação no backend para atualizar a visualização do player no ranking.
+Sim. Todas funções implementadas funcionam de acordo com o esperado.
 
 ### Conseguiu polir a aplicação?
 Sim. Tanto no ELM quanto no HASKELL as funções estão tipadas e os códigos estão modularizados.
