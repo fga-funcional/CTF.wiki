@@ -1,5 +1,7 @@
 # Capture The Flag!
 
+[Relatório detalhado](https://github.com/fga-funcional/CTF/wiki/Relatorio)
+
 ## Features:
 
 * Visualização de diferentes seções
