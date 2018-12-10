@@ -29,7 +29,7 @@ Sim. Todas funções implementadas funcionam de acordo com o esperado.
 Sim. Tanto no ELM quanto no HASKELL as funções estão tipadas e os códigos estão modularizados.
 
 ### Pronto para produção?
-Não. Como foi explicitado acima, a funcionalidade de visualização do ranking não está completamente funcional para o usuário final. E melhorias no layouts são bem vindas também.
+Talvez, melhorias no layouts são bem vindas também, e seria necessário implementação de funcionalidades permitindo uma desafio multiplayer.
 
 ## 3.
 
